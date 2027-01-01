@@ -16,8 +16,6 @@ Sur Chronos MC, le temps est plus qu'une horloge : c'est ta ressource de vie. Tu
 | Boutique | https://chronosmc.alwaysdata.net/shop |
 | Discord | https://discord.gg/DHjVsZeRTb |
 | Launcher officiel | Chronos MC, version 1.5.0 |
-| Saison en cours | Saison 2 : Le Réveil du Temps (depuis le 22 janvier 2027) |
-
 ## Comment lire ce wiki
 
 Si tu arrives sur le serveur, lis les pages dans cet ordre :
