@@ -30,6 +30,5 @@ Ensuite, parcours les pages qui t'intéressent : guildes, territoires, boss, cai
 
 ## Bon à savoir
 
-* Ce wiki décrit le serveur au début de la **Saison 2** (janvier 2027).
 * Les commandes en jeu sont écrites avec `/` : tape-les dans le chat.
 * Les liens vers le site, le Discord et le règlement sont aussi disponibles en jeu avec `/site`, `/discord`, `/regle` et `/wiki`.
