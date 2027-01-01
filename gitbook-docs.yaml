@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Chronos MC Docs
+  structure:
+    - type: space
+      key: space-wiki
+      title: Wiki Chronos MC
+      path: wiki
+      default: true
+      content:
+        directory: ./
