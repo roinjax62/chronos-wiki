@@ -38,7 +38,6 @@
 
 ## Les saisons et événements
 
-* [La Saison 2 : Le Réveil du Temps](saison2.md)
 * [Halloween 2026 et Noël 2026](evenements-saisonniers.md)
 
 ## Aide et informations
