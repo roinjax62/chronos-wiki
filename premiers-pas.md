@@ -17,7 +17,7 @@ Bienvenue sur Chronos MC ! Voici ce qui t'attend à ta première connexion.
 | 7 | Utiliser `/g top` | 3 diamants |
 | 8 | Voter pour le serveur | Une Clé de Vote |
 
-Tu peux revoir le tutoriel à tout moment avec `/tuto`. Pour le recommencer de zéro, utilise `/resettuto`.
+Tu peux revoir le tutoriel à tout moment avec `/tuto`.
 
 ## 2. Ton bouclier de débutant
 
